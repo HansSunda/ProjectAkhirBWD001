@@ -1,0 +1,44 @@
+/* =======================
+   STYLE.CSS
+   ======================= */
+
+/* Umum */
+body {
+  background-color: #fff;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Harga Produk */
+.price-tag {
+  position: absolute;
+  background-color: #ff0080;
+  color: white;
+  font-weight: bold;
+  border-radius: 50%;
+  padding: 10px 14px;
+  font-size: 0.9rem;
+  transform: translate(80px, -20px);
+}
+
+/* Gambar Produk */
+.card img {
+  border: 4px solid #f4f4f4;
+  transition: transform 0.3s;
+}
+
+.card img:hover {
+  transform: scale(1.05);
+}
+
+/* Navbar */
+.nav-link.active {
+  background-color: #f5f56d;
+  border-radius: 6px;
+  padding: 4px 10px;
+}
+
+/* Footer */
+footer {
+  font-size: 0.9rem;
+  color: #555;
+}

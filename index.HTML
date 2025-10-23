@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayam Penyet Kemang Timur</title>
+  <!-- Link Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Link CSS Eksternal -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar navbar-expand-lg bg-white shadow-sm py-3 px-4">
+    <div class="container-fluid">
+      <!-- Logo -->
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
+        <img src="assets/img/logo.png" alt="Logo Ayam Penyet" width="50" class="me-2">
+        <span>AYAM PENYET <br><small class="text-muted">KEMANG TIMUR</small></span>
+      </a>
+
+      <!-- Tombol toggle untuk mobile -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Menu Navigasi -->
+      <div class="collapse navbar-collapse justify-content-end fix" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item mx-2"><a class="nav-link active text-warning fw-bold" href="#">HOME</a></li>
+          <li class="nav-item mx-2"><a class="nav-link text-dark fw-semibold" href="menu.html">MENU</a></li>
+          <li class="nav-item mx-2"><a class="nav-link text-dark fw-semibold" href="about.html">ABOUT US</a></li>
+          <li class="nav-item mx-2"><a class="nav-link text-dark fw-semibold" href="about.html">ORDER</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="container py-5">
+    <div class="row">
+      <!-- Kolom kiri -->
+      <div class="col-lg-3 text-center text-lg-start mb-4">
+        <h1 class="fw-bold display-4">FEATURED</h1>
+      </div>
+
+      <!-- Kolom kanan (Produk utama) -->
+      <div class="col-lg-9">
+        <div class="row g-4">
+          <!-- Produk 1 -->
+          <div class="col-md-4 text-center">
+            <div class="card border-0">
+              <img src="assets/img/ayam-geprek.jpg" class="rounded-circle mx-auto" width="200" alt="Ayam Geprek">
+              <span class="price-tag">13K</span>
+              <div class="card-body">
+                <h5 class="fw-bold">AYAM GEPREK</h5>
+                <p class="small text-muted">
+                  Ayam goreng tepung yang digeprek dan disiram sambal pedas segar. Renyah, gurih, dan pedasnya pas — cocok untuk penggemar rasa kuat dan menggugah selera.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Produk 2 -->
+          <div class="col-md-4 text-center">
+            <div class="card border-0">
+              <img src="assets/img/indomie.jpg" class="rounded-circle mx-auto" width="200" alt="Indomie Goreng">
+              <span class="price-tag">10K</span>
+              <div class="card-body">
+                <h5 class="fw-bold">INDOMIE GORENG</h5>
+                <p class="small text-muted">
+                  Menu favorit sepanjang masa! Mi instan dengan bumbu khas Indonesia yang bisa dinikmati dengan cita rasa gurih dan lezat.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Produk 3 -->
+          <div class="col-md-4 text-center">
+            <div class="card border-0">
+              <img src="assets/img/peyek.jpg" class="rounded-circle mx-auto" width="200" alt="Peyek">
+              <span class="price-tag">3K</span>
+              <div class="card-body">
+                <h5 class="fw-bold">PEYEK</h5>
+                <p class="small text-muted">
+                  Renyah, gurih, dan penuh kacang! Peyek buatan sendiri yang cocok jadi camilan atau pelengkap lauk makan.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="text-center py-3 bg-light mt-5">
+    <small>© 2025 Ayam Penyet Kemang Timur | Dibuat oleh Kelompok Web Dev</small>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
